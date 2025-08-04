@@ -1,2 +1,2 @@
 # Ecommerce-website
-performing crud using DRF
+performing crud using DRF API
